@@ -159,7 +159,7 @@ NVidia cards seem to work ok, but AMD cards are a WIP.
 * Some older GPU's, OSes, or HDMI-to-VGA adapters may need a monitor plugged in, but not necessarily turned on, for the GyrSync to be detected. 
 * Some HDMI-to-VGA dongles may mux-in EDID, which is ok, or simply provide their own, which is not.
 * The EDID's allow audio over HDMI - change sound output in Windows if you need to.
-* Something like crt_emudriver, CRU, or setting a cmdline.txt EDID in Linux, can override any physical EDID, and you won't see the GyrSync or it’s modelines listed anywhere. (Sync-protection and other features will still work as normal)
+* Something like crt_emudriver, CRU, or setting a cmdline.txt EDID in Linux, can override any physical EDID, and you won't see the GyrSync or its modelines listed anywhere. (Sync-protection and other features will still work as normal)
 
 HDMI-to-VGA adapters can be great, but most cheap ones are now complete shit. At time of writing, [this cheap one](https://www.aliexpress.com/item/32976152001.html?spm=a2g0o.order_list.order_list_main.30.49cd1802Jc2KAH) works with the GyrSync, and probably with 240p in general :) (You need the flat cable version with audio). To use this particular converter you need a monitor plugged in, as above.
 
