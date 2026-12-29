@@ -19,7 +19,7 @@ Powered via your VGA port, or any USB-C cable. Updates/reprograms via a single G
 * Three user profiles can hold different settings. 
 * Lockout mode swallows stray button presses.
 * Headless UI operation possible, for the most part.
-* Diagnostic tools beyond the simple pass/fail sync rate indication, which itself is nothing to sneeze at!
+* Diagnostic tools beyond the simple pass/fail sync rate indication, which by itself is nothing to sneeze at!
 
 <img width="3000" height="730" alt="Plan+test" src="https://github.com/user-attachments/assets/9b727867-fdf2-4eab-9090-752d94e9608e" />
 
